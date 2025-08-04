@@ -1,0 +1,16 @@
+footer {
+  background-color: #1e2f40;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+footer a {
+  color: #ffc107;
+  text-decoration: none;
+}
+
+.card-title {
+  font-weight: bold;
+  color: #3535dc;
+}
